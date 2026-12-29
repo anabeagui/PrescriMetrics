@@ -1,44 +1,62 @@
+![PrescriMetrics — Análise da prescrição em cuidados de saúde primários](imagens/banner.svg)
+
 # PrescriMetrics
 
-**Análise da prescrição de MCDT nos cuidados de saúde primários**
-Versão 10.7 · Ana Beatriz Guimarães · Português de Portugal
+**Versão 10.7 · Ana Beatriz Guimarães · Portugal** · [English overview](docs/English.md)
 
-Como varia a prescrição de exames entre equipas quando se tem em conta o número de consultas? O PrescriMetrics reúne dois relatórios Excel exportados do MIM@uf e permite explorar quantidades, taxas e despesa SNS por exame, médico e equipa.
+O PrescriMetrics ajuda médicos de família, internos e equipas de saúde a perceber como varia a prescrição de meios complementares de diagnóstico e terapêutica (MCDT). A partir de dois relatórios Excel do MIM@uf, permite comparar exames, atividade assistencial e despesa SNS.
 
-[**Pedir acesso gratuito**](ACESSO.md) · [Guia em PDF](Guia.pdf) · [Metodologia](Metodologia.md) · [Licença](LICENSE.md)
+**Utilização gratuita mediante autorização · Funciona offline no Chrome em macOS · Sem instalação da aplicação**
 
-![Visão geral da unidade fictícia, com volume e despesa por exame](imagens/visao-geral.png)
+## Obter a aplicação
 
-## Experimentar a versão 10.7
+Este repositório contém manuais e exemplos fictícios. **O ZIP do botão Code não inclui a aplicação.** O ficheiro HTML é entregue separadamente a quem tiver autorização.
 
-A aplicação é distribuída separadamente, mediante autorização. Este repositório contém os manuais, imagens e exemplos. Use **Issues → New issue → Pedir acesso ou autorização** para contactar a autora. Não publique dados reais ou anexos.
+Os pedidos ficam associados ao perfil GitHub e, num repositório público, podem ser lidos por qualquer pessoa. Não inclua contactos, identificação da unidade, dados clínicos ou anexos.
 
-Com o pacote autorizado, abra o HTML localmente no Chrome. Não precisa de instalar um servidor. Selecione os livros [P03 de consultas](demo/P03_Demo.xlsx) e [P07 de exames](demo/P07_Demo.xlsx). Confirme «Unidade Fictícia — DEMO», janeiro a março de 2030, e escolha **Confirmar importação**. Todos os valores do exemplo são fictícios.
+[**Pedir acesso gratuito**](https://github.com/anabeagui/PrescriMetrics/issues/new?template=acesso.yml) · [Condições de acesso](docs/ACESSO.md) · [Perguntas frequentes](docs/FAQ.md) · [Licença](LICENSE.md)
 
-| Indicador | Resultado com as predefinições |
-|---|---:|
-| Consultas totais | 1 560 |
-| Consultas presenciais | 1 240 |
-| Exames prescritos | 1 670 |
-| Valor SNS | 8 499 € |
-| Exames por 100 consultas totais | 107,1 |
+## O que pode explorar
 
-Em **Configurações → Metodologia**, escolha ambos os denominadores. A taxa passa para 134,7 por 100 consultas presenciais porque o denominador é menor. A quantidade de exames mantém-se. Em **Análise transversal**, compare a dispersão entre os oito códigos fictícios.
+- **Visão geral e Exame** — identifique os exames mais frequentes ou dispendiosos e compare as respetivas taxas.
+- **Médico e Equipa** — relacione a prescrição com o volume de consultas e observe diferenças dentro da equipa.
+- **Análise transversal e Configurações** — compare a dispersão, mude de referência e investigue o efeito dos limiares.
 
-![Variabilidade das taxas de prescrição no exemplo fictício](imagens/variabilidade.png)
+[![Exemplo fictício de volume de exames e despesa SNS](imagens/visao-geral.png)](imagens/visao-geral.png)
 
-## Interpretar com prudência
+[Ver os seis separadores em tamanho integral](docs/Galeria.md)
 
-Uma diferença de taxa pode justificar uma revisão do contexto. Não permite concluir se uma prescrição é clinicamente adequada. A aplicação funciona offline e guarda localmente a metodologia aplicada e as classificações manuais. O ambiente confirmado é Chrome em macOS. Consulte os [limites de utilização](DISCLAIMER.md) e a [validação técnica](docs/Validacao.md).
+## Porque muda a taxa quando se contam apenas consultas presenciais?
 
-## Documentação
+Com o pacote autorizado, abra PrescriMetrics.html no Chrome. Selecione os livros [P03 de consultas](demo/P03_Demo.xlsx) e [P07 de exames](demo/P07_Demo.xlsx). Confirme «Unidade Fictícia — DEMO», janeiro a março de 2030, e escolha **Confirmar importação**. Os dados e preços são fictícios.
 
-[Início rápido](Inicio.md) · [Manual de utilização](Utilizacao.md) · [Dicionário](docs/Dicionario.md) · [Notas da versão](CHANGELOG.md)
+Em **Configurações → Metodologia**, escolha ambos os denominadores e aplique as alterações.
 
-[Privacidade](PRIVACY.md) · [Segurança](SECURITY.md) · [Autoria e componentes](NOTICE.md)
+| Base | Consultas | Exames | Exames por 100 consultas |
+|---|---:|---:|---:|
+| Total | 1 560 | 1 670 | 107,1 |
+| Presencial | 1 240 | 1 670 | 134,7 |
+
+O volume de exames e a despesa de 8 499 € mantêm-se. A taxa aumenta porque se divide a mesma quantidade por menos consultas. Uma diferença estatística, por si só, não demonstra inadequação clínica.
+
+[![Dispersão das taxas entre oito códigos fictícios](imagens/variabilidade.png)](imagens/variabilidade.png)
+
+## Privacidade e limites
+
+A aplicação processa os relatórios localmente e guarda no navegador a metodologia aplicada e as classificações manuais. Não carregue relatórios reais no GitHub. A validação externa e a avaliação integral da acessibilidade continuam por realizar.
+
+[Privacidade](docs/PRIVACY.md) · [Segurança](SECURITY.md) · [Validação técnica](docs/Validacao.md) · [Limites](docs/DISCLAIMER.md)
+
+## Documentação e contacto
+
+[Guia PDF](docs/Guia.pdf) · [Início rápido](docs/Inicio.md) · [Manual](docs/Utilizacao.md) · [Metodologia](docs/Metodologia.md) · [Dicionário](docs/Dicionario.md) · [Notas da versão](CHANGELOG.md)
+
+O contacto é feito exclusivamente pelo GitHub. [Pedir autorização especial](https://github.com/anabeagui/PrescriMetrics/issues/new?template=autorizacao.yml) · [Colocar uma dúvida ou sugerir uma melhoria](https://github.com/anabeagui/PrescriMetrics/issues/new?template=duvidas.yml)
 
 ## Como citar
 
-Guimarães, Ana Beatriz (2026). *PrescriMetrics* (versão 10.7) [Software]. Consulte os [metadados de citação](CITATION.cff).
+Guimarães, A. B. (2026). *PrescriMetrics* (versão 10.7) [Software]. GitHub. https://github.com/anabeagui/PrescriMetrics
 
-© 2026 Ana Beatriz Guimarães. Todos os direitos reservados sobre os elementos próprios. Utilização gratuita nas condições da licença.
+[Metadados de citação](CITATION.cff) · [Autoria e componentes](docs/NOTICE.md)
+
+© 2026 Ana Beatriz Guimarães. Todos os direitos reservados sobre os elementos próprios.

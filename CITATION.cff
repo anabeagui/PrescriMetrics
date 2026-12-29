@@ -6,8 +6,14 @@ authors:
   - family-names: "Guimarães"
     given-names: "Ana Beatriz"
 version: "10.7"
-abstract: "Aplicação local para análise descritiva e comparativa da prescrição de meios complementares de diagnóstico e terapêutica."
+abstract: "Aplicação local para comparar volume, taxas de prescrição e despesa SNS por exame, médico e equipa, com referências e limiares configuráveis. A análise é descritiva e não determina a adequação clínica individual."
 keywords:
   - "MCDT"
   - "cuidados de saúde primários"
   - "variabilidade da prescrição"
+  - "primary care"
+  - "diagnostic tests"
+  - "clinical governance"
+date-released: 2026-12-27
+url: "https://github.com/anabeagui/PrescriMetrics"
+license-url: "https://github.com/anabeagui/PrescriMetrics/blob/main/LICENSE.md"

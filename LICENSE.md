@@ -23,10 +23,10 @@ Conserve os avisos de autoria e as licenças de terceiros. Não atribua a si ou 
 
 Pode consultar, descarregar e utilizar para estudo e demonstração os manuais, imagens e exemplos sintéticos publicados pela autora. A publicação no GitHub preserva as permissões concedidas pelos termos dessa plataforma, incluindo a criação de forks dentro do serviço. Essas permissões não tornam público o pacote de distribuição reservado. Outras formas de reutilização dos materiais próprios dependem de autorização escrita, ressalvados os usos permitidos por lei.
 
-Mantêm-se os direitos imperativos dos utilizadores legítimos, incluindo cópia de apoio, observação, estudo, ensaio e interoperabilidade nas condições legalmente previstas. Estas condições não restringem permissões concedidas diretamente por titulares de componentes de terceiros. Consulte [os avisos](NOTICE.md).
+Mantêm-se os direitos imperativos dos utilizadores legítimos, incluindo cópia de apoio, observação, estudo, ensaio e interoperabilidade nas condições legalmente previstas. Estas condições não restringem permissões concedidas diretamente por titulares de componentes de terceiros. Consulte [os avisos](docs/NOTICE.md).
 
 ## 5. Utilização responsável e duração
 
 O programa é descritivo e comparativo. O utilizador verifica as fontes, a adequação do tratamento de dados e a interpretação dos resultados. A ferramenta não determina a adequação clínica individual. Não se promete compatibilidade universal, suporte continuado ou atualizações. Mantêm-se as garantias e responsabilidades que a lei não permita excluir.
 
-A licença mantém-se para a versão autorizada enquanto forem cumpridas as suas condições, sem prejuízo dos meios legais aplicáveis em caso de incumprimento. Alterações futuras das condições não substituem retroativamente esta licença. As autorizações adicionais devem identificar por escrito o âmbito, os destinatários e a duração. Para pedidos, consulte [Acesso](ACESSO.md).
+A licença mantém-se para a versão autorizada enquanto forem cumpridas as suas condições, sem prejuízo dos meios legais aplicáveis em caso de incumprimento. Alterações futuras das condições não substituem retroativamente esta licença. As autorizações adicionais devem identificar por escrito o âmbito, os destinatários e a duração. Para pedidos, consulte [Acesso](docs/ACESSO.md).
