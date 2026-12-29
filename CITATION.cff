@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Ao usar o PrescriMetrics em investigação ou formação, cite a autora e a versão utilizada."
+type: software
+title: "PrescriMetrics"
+authors:
+  - family-names: "Guimarães"
+    given-names: "Ana Beatriz"
+version: "10.7"
+abstract: "Aplicação local para análise descritiva e comparativa da prescrição de meios complementares de diagnóstico e terapêutica."
+keywords:
+  - "MCDT"
+  - "cuidados de saúde primários"
+  - "variabilidade da prescrição"
