@@ -1,0 +1,38 @@
+name: "Pedir acesso ou autorização"
+description: "Contacto com Ana Beatriz Guimarães através do GitHub."
+title: "[PrescriMetrics] Pedido de acesso"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Este pedido é público e fica associado ao seu perfil GitHub. Não envie nomes, contactos, identificação da unidade, livros, imagens ou dados de atividade. Leia LICENSE.md antes de pedir a aplicação. A submissão não concede acesso automático.
+  - type: dropdown
+    id: pedido
+    attributes:
+      label: "Tipo de pedido"
+      options:
+        - "Acesso individual à versão 10.7"
+        - "Acesso institucional para representante autorizado"
+        - "Pedido de autorização adicional ou esclarecimento"
+    validations:
+      required: true
+  - type: dropdown
+    id: finalidade
+    attributes:
+      label: "Finalidade"
+      options:
+        - "Uso pessoal ou assistencial"
+        - "Governação clínica e melhoria da qualidade"
+        - "Investigação, ensino ou formação"
+        - "Outro uso sujeito a análise"
+    validations:
+      required: true
+  - type: checkboxes
+    id: termos
+    attributes:
+      label: "Condições"
+      options:
+        - label: "Li os termos 1.0 de LICENSE.md. Se peço acesso ao PrescriMetrics 10.7, aceito essas condições e tenho legitimidade para o pedido."
+          required: true
+        - label: "Compreendo que este pedido é público e não contém dados pessoais adicionais, clínicos ou institucionais."
+          required: true
