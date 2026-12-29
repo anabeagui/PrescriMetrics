@@ -1,0 +1,28 @@
+name: "Colocar uma dúvida ou sugerir uma melhoria"
+description: "Colocar uma dúvida ou sugerir uma melhoria · PrescriMetrics 10.7"
+title: "[PrescriMetrics] Colocar uma dúvida ou sugerir uma melhoria"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Este pedido pode tornar-se público**, incluindo o perfil e as respostas. Não inclua nomes, contactos, instituições, dados clínicos ou anexos. Leia as [condições de acesso](https://github.com/anabeagui/PrescriMetrics/blob/main/docs/ACESSO.md) e a [licença](https://github.com/anabeagui/PrescriMetrics/blob/main/LICENSE.md). A submissão não concede autorização automática.
+  - type: input
+    id: campo0
+    attributes:
+      label: "Assunto"
+      description: "Indique o tema, por exemplo acesso, licença, metodologia ou utilização."
+    validations:
+      required: true
+  - type: input
+    id: campo1
+    attributes:
+      label: "Pergunta ou sugestão"
+      description: "Use apenas exemplos fictícios. Para vulnerabilidades consulte SECURITY.md e não descreva a falha aqui."
+    validations:
+      required: true
+  - type: checkboxes
+    attributes:
+      label: "Privacidade"
+      options:
+        - label: "Compreendo a visibilidade do pedido e não incluí elementos identificativos adicionais, dados reservados ou anexos."
+          required: true

@@ -1,38 +1,34 @@
-name: "Pedir acesso ou autorização"
-description: "Contacto com Ana Beatriz Guimarães através do GitHub."
-title: "[PrescriMetrics] Pedido de acesso"
+name: "Pedir acesso gratuito"
+description: "Pedir acesso gratuito · PrescriMetrics 10.7"
+title: "[PrescriMetrics] Pedir acesso gratuito"
 body:
   - type: markdown
     attributes:
       value: |
-        Este pedido é público e fica associado ao seu perfil GitHub. Não envie nomes, contactos, identificação da unidade, livros, imagens ou dados de atividade. Leia LICENSE.md antes de pedir a aplicação. A submissão não concede acesso automático.
-  - type: dropdown
-    id: pedido
+        **Este pedido pode tornar-se público**, incluindo o perfil e as respostas. Não inclua nomes, contactos, instituições, dados clínicos ou anexos. Leia as [condições de acesso](https://github.com/anabeagui/PrescriMetrics/blob/main/docs/ACESSO.md) e a [licença](https://github.com/anabeagui/PrescriMetrics/blob/main/LICENSE.md). A submissão não concede autorização automática.
+  - type: input
+    id: campo0
     attributes:
-      label: "Tipo de pedido"
-      options:
-        - "Acesso individual à versão 10.7"
-        - "Acesso institucional para representante autorizado"
-        - "Pedido de autorização adicional ou esclarecimento"
+      label: "Âmbito"
+      description: "Escreva individual ou institucional. O pedido institucional exige poderes de representação."
     validations:
       required: true
-  - type: dropdown
-    id: finalidade
+  - type: input
+    id: campo1
     attributes:
       label: "Finalidade"
-      options:
-        - "Uso pessoal ou assistencial"
-        - "Governação clínica e melhoria da qualidade"
-        - "Investigação, ensino ou formação"
-        - "Outro uso sujeito a análise"
+      description: "Escreva uma categoria, por exemplo assistência, melhoria da qualidade, ensino ou investigação."
     validations:
       required: true
   - type: checkboxes
-    id: termos
     attributes:
-      label: "Condições"
+      label: "Privacidade"
       options:
-        - label: "Li os termos 1.0 de LICENSE.md. Se peço acesso ao PrescriMetrics 10.7, aceito essas condições e tenho legitimidade para o pedido."
+        - label: "Compreendo a visibilidade do pedido e não incluí elementos identificativos adicionais, dados reservados ou anexos."
           required: true
-        - label: "Compreendo que este pedido é público e não contém dados pessoais adicionais, clínicos ou institucionais."
+  - type: checkboxes
+    attributes:
+      label: "Aceitação"
+      options:
+        - label: "Li e aceito a licença 1.0 do PrescriMetrics 10.7 e tenho legitimidade para este pedido."
           required: true
